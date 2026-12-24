@@ -11,7 +11,6 @@
 <div dir="rtl">
 تیم سی نکسوس ابزارهای کوچک و سریع می‌سازد: اپلیکیشن اندروید و افزونه‌ی مرورگر.
 </div>
-![snake](https://raw.githubusercontent.com/Vahid2585/Vahid2585/output/snake.svg)
 ## Products
 | | Name | Platform |
 |:---:|---|---|
