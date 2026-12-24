@@ -9,7 +9,7 @@
 **SI Nexus** builds small, fast tools: Android apps, Firefox add-ons and Chrome extensions.
 
 <div dir="rtl">
-تیم سی نکسوس ابزارهای کوچک و سریع می‌سازد: اپلیکیشن اندروید و افزونه‌ی مرورگر.
+تیم اس آی نکسوس ابزارهای کوچک و سریع می‌سازد: اپلیکیشن اندروید و افزونه‌ی مرورگر.
 </div>
 
 ## Products
